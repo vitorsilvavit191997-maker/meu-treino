@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cut">
+<meta name="theme-color" content="#111418">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Meu Treino</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><button class="back" id="back" style="display:none">‹ Voltar</button><h1 id="title">Meu Treino</h1><span id="hdr"></span></header>
+<main id="app"></main>
+<div class="timer" id="timer"><span>Descanso</span><b id="tleft">0:00</b><button id="tminus">−15</button><button id="tplus">+15</button><button id="tskip">Pular</button></div>
+<nav id="nav">
+  <button data-v="hoje" class="on"><span class="i">🏠</span>Início</button>
+  <button data-v="fichas"><span class="i">📋</span>Fichas</button>
+  <button data-v="historico"><span class="i">📅</span>Histórico</button>
+  <button data-v="evolucao"><span class="i">📈</span>Evolução</button>
+  <button data-v="config"><span class="i">⚙️</span>Ajustes</button>
+</nav>
+<div class="toast" id="toast"></div>
+<dialog id="dlg"></dialog>
+
+<script src="a1.js"></script>
+<script src="a2.js"></script>
+<script src="a3.js"></script>
+<script src="a4.js"></script>
+<script src="a5.js"></script>
+<script src="a6.js"></script>
+</body>
+</html>
